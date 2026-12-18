@@ -16,7 +16,7 @@ I'm a junior software developer who loves building projects and solving problems
 name: Saabierah
 role: Junior Software Developer
 focus: Full-Stack Development
-currently_learning: Java, AWS, Node.js, NestJS, Django, JavaScript, Python
+currently_learning: Java, AWS, Node.js, Next.js, NestJS, Django, JavaScript, Python
 ai_in_my_workflow: using AI to build, debug, and speed up my development workflow
 open_to: connecting, learning, and collaborating
 motto: "Get a little better every day"
@@ -28,6 +28,8 @@ motto: "Get a little better every day"
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html5" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css3" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="nextjs" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" alt="wordpress" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="django" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="nodejs" width="45" height="45"/>
